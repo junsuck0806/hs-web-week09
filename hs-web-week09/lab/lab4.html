@@ -6,13 +6,21 @@
   <title>9주차 실습 4</title>
   <style>
     /*
-    실습 4 · 기본
-
-    문제: 미디어쿼리 없이 반응형이 되는 갤러리 격자를 만드세요. 칸의 최소 폭은 200px이고, 화면이 넓어지면 열이 자동으로 늘어나야 합니다.
-    힌트: repeat(auto-fit, minmax(200px, 1fr)) 한 줄입니다.
-    꼭 들어가야 하는 것: auto-fit  minmax(200px, 1fr)|minmax(200px,1fr)  gap
+    실습 4 모범답안 — 스스로 해 본 뒤에 보세요
     */
-    /* 여기에 CSS를 작성하세요 */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      border-radius: 8px;
+    }
   </style>
 </head>
 <body>
